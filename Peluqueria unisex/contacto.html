@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Las Germanys Peluquería Unisex</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="Contacta con nosotros para reservar tu cita en Las Germanys Peluquería Unisex.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-content">
+    <!-- Navbar -->
+    <nav id="navbar" class="scrolled">
+        <div class="logo">
+            <h1>Las Germanys</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <main class="contact section-padding pt-120">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Contacto y Reservas</h2>
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <h3>Visítanos</h3>
+                    <p>📍 Calle Principal 123, Ciudad</p>
+                    <p>📞 +34 123 456 789</p>
+                    <p>✉️ info@lasgermanys.com</p>
+                    <div class="hours">
+                        <h4>Horario</h4>
+                        <p>Lunes - Viernes: 09:30 - 19:30</p>
+                        <p>Sábados: 09:00 - 14:00</p>
+                        <p>Domingos: Cerrado</p>
+                    </div>
+                </div>
+                <form class="contact-form fade-in" style="transition-delay: 0.2s;" id="booking-form">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="tel" placeholder="Teléfono" required>
+                    <select required>
+                        <option value="" disabled selected>Selecciona un servicio</option>
+                        <option value="corte">Corte</option>
+                        <option value="color">Coloración</option>
+                        <option value="tratamiento">Tratamiento</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <textarea rows="4" placeholder="Mensaje o petición especial"></textarea>
+                    <button type="submit" class="btn btn-full">Solicitar Cita</button>
+                    <p id="form-message" style="display: none; margin-top: 10px; color: var(--primary-color); font-size: 0.9rem; text-align: center;"></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Rich -->
+    <footer class="footer-rich mt-auto">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Las Germanys</h3>
+                <p class="footer-desc">Tu peluquería unisex de confianza. Estilo, elegancia y trato personalizado para resaltar tu mejor versión cada día.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul class="footer-contact">
+                    <li>📍 Calle Principal 123, Ciudad</li>
+                    <li>📞 +34 123 456 789</li>
+                    <li>✉️ info@lasgermanys.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Horario</h4>
+                <ul class="footer-hours">
+                    <li>Lunes - Viernes: 09:30 - 19:30</li>
+                    <li>Sábados: 09:00 - 14:00</li>
+                    <li>Domingos: Cerrado</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-bar text-center">
+            <p>&copy; 2026 Las Germanys Peluquería Unisex. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
